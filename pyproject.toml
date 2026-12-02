@@ -10,17 +10,17 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.165.0",
-    "uvicorn[standard]>=0.54.0",
+    "uvicorn[standard]>=0.55.0",
     "sqlalchemy[asyncio]>=2.1.9",
     "asyncpg>=0.32.0",
     "alembic>=1.20.1",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.3",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.0",
     "simhash>=2.1",
     "voyageai>=0.6.0",
-    "boto3>=1.44.7",
-    "httpx>=0.27",
+    "boto3>=1.44.17",
+    "httpx>=0.29.0",
     "pyjwt[crypto]>=2.15.1",
     "jsonschema>=4.23",
     "langdetect>=1.0.9",
@@ -46,10 +46,10 @@ dev = [
     "respx>=0.21",
     # Real-Postgres integration tier (tests/integration/test_postgres_tier.py).
     "testcontainers[postgres]>=4.15.0",
-    "pyyaml>=6.0",
+    "pyyaml>=6.0.4",
     "ruff>=0.17.6",
     "mypy>=2.4.1",
-    "types-boto3>=1.44.7",
+    "types-boto3>=1.44.17",
 ]
 
 [build-system]
