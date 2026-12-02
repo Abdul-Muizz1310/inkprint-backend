@@ -1,4 +1,10 @@
 version: 2
+
+# Alerts only (owner ruling, 2026-12-02): Dependabot raises security alerts and never opens PRs.
+# open-pull-requests-limit: 0 on every ecosystem stops version-update PRs, and Dependabot
+# security updates are disabled in the repository settings. Vulnerabilities surface as
+# Dependabot alerts; updates are applied by hand. The groups and ignores below are kept
+# as documented constraints in case PRs are ever turned back on.
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -8,7 +14,7 @@ updates:
       prefix: "chore(ci)"
     labels:
       - "dependencies"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
 
   - package-ecosystem: "uv"
     directory: "/"
@@ -18,7 +24,7 @@ updates:
       prefix: "chore(deps)"
     labels:
       - "dependencies"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     groups:
       # Minor/patch only: a group PR cannot be partially merged, so one breaking
       # major inside it would hold every benign bump hostage. Majors arrive as
